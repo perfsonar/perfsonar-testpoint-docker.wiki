@@ -30,7 +30,7 @@ docker run -d --restart unless-stopped \
               --memory-swap=32g \
               --memory-swappiness=0 \
               --network=host-eth1 \
-              --ip=192.0.2.1 \
+              --ip=192.0.2.2 \
               --ip6=2001:db8::2 \
               perfsonar/testpoint:v4.4.0
 ```
