@@ -1,3 +1,7 @@
+This page describes the steps necessary to set up a perfSONAR Docker container that directly uses on of the host's physical interfaces.
+
+This has been tested on 100 Gb/s interfaces and shows negligible loss of performance over bare metal.
+
 ## Network
 
 The container will be bound to physical interface `eth1` and use IPv4 block `192.0.2.0/24` and IPv6 block `2001:db8::/32`.
